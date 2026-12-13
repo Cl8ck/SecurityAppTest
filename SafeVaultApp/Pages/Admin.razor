@@ -5,35 +5,55 @@
 @inject CookieAuthenticationStateProvider CookieAuthenticationStateProvider
 @inject NavigationManager Navigation
 
-<PageTitle>Admins</PageTitle>
+<PageTitle>Admin console</PageTitle>
 
-<h1>Admin user management</h1>
-<p>View registered accounts, assign roles, and add users.</p>
+<div class="admin-page">
+    <header class="page-heading">
+        <div>
+            <p class="eyebrow">VAULT / CONTROL ROOM</p>
+            <h1>Admin console</h1>
+            <p class="page-subtitle">Review registered accounts and manage access roles.</p>
+        </div>
+        <span class="page-status">
+            <span class="status-indicator" aria-hidden="true"></span>
+            ADMIN AREA
+        </span>
+    </header>
 
 @if (!string.IsNullOrWhiteSpace(errorMessage))
 {
-    <div class="alert alert-danger" role="alert">@errorMessage</div>
+    <div class="alert alert-danger admin-alert" role="alert">@errorMessage</div>
 }
 
 @if (!string.IsNullOrWhiteSpace(successMessage))
 {
-    <div class="alert alert-success" role="status">@successMessage</div>
+    <div class="alert alert-success admin-alert" role="status">@successMessage</div>
 }
 
-<section class="mb-5" aria-labelledby="users-heading">
-    <h2 id="users-heading">Registered users</h2>
+<section class="vault-panel users-panel" aria-labelledby="users-heading">
+    <div class="panel-heading">
+        <div>
+            <p class="eyebrow">ACCOUNT DIRECTORY</p>
+            <h2 id="users-heading">Registered users</h2>
+            <p class="panel-description">Review account roles and update access where needed.</p>
+        </div>
+        @if (!isLoading)
+        {
+            <span class="record-count">@users.Count<small>ACCOUNTS</small></span>
+        }
+    </div>
     @if (isLoading)
     {
-        <p role="status">Loading users...</p>
+        <p class="empty-state" role="status">Loading accounts...</p>
     }
     else if (users.Count == 0)
     {
-        <p>No users are registered yet.</p>
+        <p class="empty-state">No accounts are registered yet.</p>
     }
     else
     {
         <div class="table-responsive">
-            <table class="table table-striped align-middle">
+            <table class="table table-striped align-middle vault-table">
                 <thead>
                     <tr>
                         <th scope="col">Username</th>
@@ -71,8 +91,14 @@
     }
 </section>
 
-<section aria-labelledby="create-user-heading">
-    <h2 id="create-user-heading">Add user</h2>
+<section class="vault-panel create-user-panel" aria-labelledby="create-user-heading">
+    <div class="panel-heading">
+        <div>
+            <p class="eyebrow">NEW ACCOUNT</p>
+            <h2 id="create-user-heading">Add a user</h2>
+            <p class="panel-description">Create an account and choose its initial role.</p>
+        </div>
+    </div>
     <EditForm Model="createForm" OnValidSubmit="CreateUserAsync">
         <DataAnnotationsValidator />
         <ValidationSummary />
@@ -105,6 +131,7 @@
         </div>
     </EditForm>
 </section>
+</div>
 
 @code {
     private readonly List<ManagedUserViewModel> users = [];

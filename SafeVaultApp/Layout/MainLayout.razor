@@ -4,13 +4,23 @@
         <NavMenu />
     </div>
 
-    <main>
-        <div class="top-row px-4">
-            <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">About</a>
-        </div>
+    <div class="workspace">
+        <header class="top-row">
+            <div class="topbar-context">
+                <span class="topbar-kicker">SECURE WORKSPACE</span>
+                <span class="topbar-divider" aria-hidden="true"></span>
+                <span class="topbar-caption">Your space for account access</span>
+            </div>
+            <span class="topbar-label">
+                <span class="topbar-dot" aria-hidden="true"></span>
+                SAFEVAULT
+            </span>
+        </header>
 
-        <article class="content px-4">
-            @Body
-        </article>
-    </main>
+        <main class="main-content">
+            <article class="content">
+                @Body
+            </article>
+        </main>
+    </div>
 </div>

@@ -3,6 +3,77 @@
 
 <PageTitle>Home</PageTitle>
 
-<h1>SafeVault</h1>
+<div class="dashboard-page">
+    <header class="page-heading">
+        <div>
+            <p class="eyebrow">VAULT / OVERVIEW</p>
+            <h1>Your vault</h1>
+            <p class="page-subtitle">A clear view of your SafeVault workspace.</p>
+        </div>
+        <span class="page-status">
+            <span class="status-indicator" aria-hidden="true"></span>
+            SIGNED IN
+        </span>
+    </header>
 
-<p>You are signed in. Your protected home page is ready.</p>
+    <section class="welcome-panel" aria-labelledby="welcome-heading">
+        <div class="welcome-copy">
+            <p class="eyebrow">PRIVATE WORKSPACE</p>
+            <h2 id="welcome-heading">Your space, securely in reach.</h2>
+            <p>You are signed in. Your account gives you access to the pages and tools assigned to your role.</p>
+            <div class="welcome-footnote">
+                <span class="welcome-mark" aria-hidden="true">SV</span>
+                <span>Account access is managed through your SafeVault sign-in.</span>
+            </div>
+        </div>
+        <div class="vault-art" aria-hidden="true">
+            <div class="vault-art-ring vault-art-ring-outer"></div>
+            <div class="vault-art-ring vault-art-ring-inner"></div>
+            <div class="vault-art-core">
+                <svg viewBox="0 0 48 48" focusable="false">
+                    <path d="M24 5 39 10v12c0 9.4-6.1 16.7-15 21-8.9-4.3-15-11.6-15-21V10L24 5Z" />
+                    <path d="M18 23v-2a6 6 0 0 1 12 0v2m-13 0h14v10H17V23Zm7 3v3" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <div class="summary-grid">
+        <article class="summary-card">
+            <span class="summary-index">01</span>
+            <div>
+                <p class="eyebrow">YOUR ACCOUNT</p>
+                <h3>Personal workspace</h3>
+                <p>Your signed-in area is ready to use.</p>
+            </div>
+        </article>
+
+        <AuthorizeView Roles="Admin">
+            <Authorized>
+                <article class="summary-card summary-card-featured">
+                    <span class="summary-index">02</span>
+                    <div>
+                        <p class="eyebrow">ADMINISTRATION</p>
+                        <h3>Manage access</h3>
+                        <p>Review accounts and assigned roles.</p>
+                        <NavLink class="summary-link" href="admin">Open admin console <span aria-hidden="true">→</span></NavLink>
+                    </div>
+                </article>
+            </Authorized>
+        </AuthorizeView>
+
+        <AuthorizeView Roles="User">
+            <Authorized>
+                <article class="summary-card">
+                    <span class="summary-index">02</span>
+                    <div>
+                        <p class="eyebrow">YOUR SPACE</p>
+                        <h3>Account workspace</h3>
+                        <p>Open your member area and continue.</p>
+                        <NavLink class="summary-link" href="user">Open workspace <span aria-hidden="true">→</span></NavLink>
+                    </div>
+                </article>
+            </Authorized>
+        </AuthorizeView>
+    </div>
+</div>

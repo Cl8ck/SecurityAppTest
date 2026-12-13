@@ -7,7 +7,39 @@
 <PageTitle>@(isRegistering ? "Create account" : "Sign in")</PageTitle>
 
 <div class="auth-page">
-    <section class="auth-card" aria-labelledby="auth-title">
+    <section class="auth-shell" aria-label="SafeVault account access">
+        <aside class="auth-aside">
+            <div class="auth-brand">
+                <span class="auth-brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 40 40" focusable="false">
+                        <path d="M20 3.5 33 8v10.6c0 8.2-5.3 14.5-13 18-7.7-3.5-13-9.8-13-18V8l13-4.5Z" />
+                        <path d="M14.4 19.8v-2.1a5.6 5.6 0 0 1 11.2 0v2.1m-12.5 0h13.8v9H13.1v-9Zm6.9 3.2v2.6" />
+                    </svg>
+                </span>
+                <span class="auth-brand-copy">
+                    <strong>SAFEVAULT</strong>
+                    <small>PRIVATE ACCESS</small>
+                </span>
+            </div>
+            <div class="vault-art auth-vault-art" aria-hidden="true">
+                <div class="vault-art-ring vault-art-ring-outer"></div>
+                <div class="vault-art-ring vault-art-ring-inner"></div>
+                <div class="vault-art-core">
+                    <svg viewBox="0 0 48 48" focusable="false">
+                        <path d="M24 5 39 10v12c0 9.4-6.1 16.7-15 21-8.9-4.3-15-11.6-15-21V10L24 5Z" />
+                        <path d="M18 23v-2a6 6 0 0 1 12 0v2m-13 0h14v10H17V23Zm7 3v3" />
+                    </svg>
+                </div>
+            </div>
+            <div class="auth-aside-copy">
+                <p class="eyebrow">YOUR ACCOUNT, YOUR SPACE</p>
+                <h2>Everything starts with secure access.</h2>
+                <p>Sign in to continue to the areas available to your account.</p>
+            </div>
+            <div class="auth-aside-foot">ROLE-BASED ACCESS</div>
+        </aside>
+
+        <div class="auth-card">
         <p class="auth-eyebrow">SAFEVAULT</p>
         <h1 id="auth-title">@(isRegistering ? "Create your account" : "Welcome back")</h1>
         <p class="auth-description">@(isRegistering ? "Register to access your secure home." : "Sign in to continue to your secure home.")</p>
@@ -69,6 +101,7 @@
                 <span>New to SafeVault? <button class="btn btn-link p-0" @onclick="ShowRegister">Create an account</button></span>
             }
         </p>
+        </div>
     </section>
 </div>
 

@@ -1,31 +1,28 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\SafeVaultApp.csproj": {}
+    "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\SafeVaultApp.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\SafeVaultApp.csproj": {
+    "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\SafeVaultApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\SafeVaultApp.csproj",
+        "projectUniqueName": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\SafeVaultApp.csproj",
         "projectName": "SafeVaultApp",
-        "projectPath": "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\SafeVaultApp.csproj",
-        "packagesPath": "C:\\Users\\Jason Martinez\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\obj\\",
+        "projectPath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\SafeVaultApp.csproj",
+        "packagesPath": "C:\\Users\\jason\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
         ],
         "configFilePaths": [
-          "C:\\Users\\Jason Martinez\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\jason\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -45,7 +42,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -55,7 +52,7 @@
             "Microsoft.AspNetCore.App.Internal.Assets": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.8, )",
+              "version": "[10.0.15, )",
               "autoReferenced": true
             },
             "Microsoft.AspNetCore.Components.Authorization": {
@@ -74,13 +71,13 @@
             "Microsoft.NET.ILLink.Tasks": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.8, )",
+              "version": "[10.0.15, )",
               "autoReferenced": true
             },
             "Microsoft.NET.Sdk.WebAssembly.Pack": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[10.0.8, )",
+              "version": "[10.0.15, )",
               "autoReferenced": true
             }
           },
@@ -98,7 +95,7 @@
           "downloadDependencies": [
             {
               "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
-              "version": "[10.0.8, 10.0.8]"
+              "version": "[10.0.15, 10.0.15]"
             }
           ],
           "frameworkReferences": {
@@ -106,7 +103,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

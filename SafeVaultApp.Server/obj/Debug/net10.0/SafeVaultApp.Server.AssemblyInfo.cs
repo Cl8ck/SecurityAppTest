@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SafeVaultApp.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+30c04954920c2be333489fa45b97d1dc60e5a34a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1097ed0da584d2081cbf4b24a5763e90ed9a712d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SafeVaultApp.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SafeVaultApp.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

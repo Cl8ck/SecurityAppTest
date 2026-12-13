@@ -1,27 +1,52 @@
 {
   "version": 2,
-  "dgSpecHash": "unUzTE/4824=",
+  "dgSpecHash": "8JEAXppPHIM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj",
+  "projectFilePath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly\\10.0.13\\microsoft.aspnetcore.components.webassembly.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.server\\10.0.13\\microsoft.aspnetcore.components.webassembly.server.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\10.0.13\\microsoft.aspnetcore.identity.entityframeworkcore.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.13\\microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.13\\microsoft.data.sqlite.core.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.13\\microsoft.entityframeworkcore.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.13\\microsoft.entityframeworkcore.abstractions.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.13\\microsoft.entityframeworkcore.analyzers.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.13\\microsoft.entityframeworkcore.relational.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite\\10.0.13\\microsoft.entityframeworkcore.sqlite.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite.core\\10.0.13\\microsoft.entityframeworkcore.sqlite.core.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.13\\microsoft.extensions.dependencymodel.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.jsinterop.webassembly\\10.0.13\\microsoft.jsinterop.webassembly.10.0.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.13\\sqlitepclraw.bundle_e_sqlite3.2.1.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\sqlitepclraw.core\\2.1.13\\sqlitepclraw.core.2.1.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.13\\sqlitepclraw.lib.e_sqlite3.2.1.13.nupkg.sha512",
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.13\\sqlitepclraw.provider.e_sqlite3.2.1.13.nupkg.sha512"
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly\\10.0.13\\microsoft.aspnetcore.components.webassembly.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.aspnetcore.components.webassembly.server\\10.0.13\\microsoft.aspnetcore.components.webassembly.server.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\10.0.13\\microsoft.aspnetcore.identity.entityframeworkcore.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.13\\microsoft.aspnetcore.openapi.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.13\\microsoft.data.sqlite.core.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.13\\microsoft.entityframeworkcore.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.13\\microsoft.entityframeworkcore.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.13\\microsoft.entityframeworkcore.analyzers.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.13\\microsoft.entityframeworkcore.relational.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite\\10.0.13\\microsoft.entityframeworkcore.sqlite.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite.core\\10.0.13\\microsoft.entityframeworkcore.sqlite.core.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.13\\microsoft.extensions.dependencymodel.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.jsinterop.webassembly\\10.0.13\\microsoft.jsinterop.webassembly.10.0.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.13\\sqlitepclraw.bundle_e_sqlite3.2.1.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\sqlitepclraw.core\\2.1.13\\sqlitepclraw.core.2.1.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.13\\sqlitepclraw.lib.e_sqlite3.2.1.13.nupkg.sha512",
+    "C:\\Users\\jason\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.13\\sqlitepclraw.provider.e_sqlite3.2.1.13.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "El paquete \"Microsoft.AspNetCore.Components.WebAssembly.Server\" 10.0.13 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-g27p-qf6j-c96c",
+      "projectPath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj",
+      "libraryId": "Microsoft.AspNetCore.Components.WebAssembly.Server",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "El paquete \"Microsoft.AspNetCore.Identity.EntityFrameworkCore\" 10.0.13 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+      "projectPath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj",
+      "libraryId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }
