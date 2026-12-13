@@ -34,7 +34,7 @@ The standalone WebAssembly client is optional. Its development profile uses port
 
 ## Local administrator account
 
-Default Admin credentials are username:AdminTest passrword:Admin@password1
+There are no built-in administrator credentials.
 To create or promote the local test administrator, set both bootstrap settings in the same PowerShell terminal before starting the server:
 
 ```powershell
@@ -44,6 +44,14 @@ dotnet run --project SafeVaultApp.Server\SafeVaultApp.Server.csproj
 ```
 
 When prompted, enter the practice password provided for your local environment. The prompt keeps it out of the README and source control. The password must satisfy the configured Identity policy: at least 12 characters with uppercase, lowercase, a number, and a non-alphanumeric character. The bootstrap settings are used at server startup; leave them unset when they are not needed. Never put real or reusable credentials in source files or commit history.
+
+## Deploy a public demo to Render
+
+The root `render.yaml` defines a free Render web service that builds the server and Blazor client from the included `Dockerfile`. Push the repository to GitHub, then create a Blueprint in Render and select that repository. Render will prompt for `SafeVault__AdminPassword`; enter a unique password that meets the Identity policy. The demo admin username is `DemoAdmin`.
+
+The password is intentionally not stored in GitHub. If you give visitors the demo credentials, assume they are public and use this service only with fake data. The Admin role can list accounts, create accounts (including Admins), and change roles.
+
+This demo uses SQLite on Render's ephemeral filesystem and has no persistent disk. Accounts and changes made during testing are lost when Render restarts or redeploys the service. When the database is fresh, the bootstrap settings recreate the demo admin. They do not reset the password for an existing account.
 
 ## Authentication and management API
 

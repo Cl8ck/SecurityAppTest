@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: safevault-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeployTrigger: commit
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ASPNETCORE_URLS
+        value: http://0.0.0.0:10000
+      - key: SafeVault__AdminUsername
+        value: DemoAdmin
+      - key: SafeVault__AdminPassword
+        sync: false

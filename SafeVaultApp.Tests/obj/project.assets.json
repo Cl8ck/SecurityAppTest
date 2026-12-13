@@ -3704,31 +3704,28 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Jason Martinez\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\jason\\.nuget\\packages\\": {},
+    "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Tests\\SafeVaultApp.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Tests\\SafeVaultApp.Tests.csproj",
       "projectName": "SafeVaultApp.Tests",
-      "projectPath": "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Tests\\SafeVaultApp.Tests.csproj",
-      "packagesPath": "C:\\Users\\Jason Martinez\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Tests\\obj\\",
+      "projectPath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Tests\\SafeVaultApp.Tests.csproj",
+      "packagesPath": "C:\\Users\\jason\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
       ],
       "configFilePaths": [
-        "C:\\Users\\Jason Martinez\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\jason\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -3736,8 +3733,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj": {
-              "projectPath": "C:\\Users\\Jason Martinez\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj"
+            "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj": {
+              "projectPath": "C:\\Users\\jason\\Documents\\GitHub\\SecurityAppTest\\SafeVaultApp.Server\\SafeVaultApp.Server.csproj"
             }
           }
         }
@@ -3752,7 +3749,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -3792,7 +3789,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -4069,5 +4066,57 @@
         }
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"Microsoft.AspNetCore.Components.WebAssembly.Server\" 10.0.13 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-g27p-qf6j-c96c",
+      "libraryId": "Microsoft.AspNetCore.Components.WebAssembly.Server",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"Microsoft.AspNetCore.Identity.EntityFrameworkCore\" 10.0.13 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+      "libraryId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"Microsoft.Extensions.Identity.Core\" 10.0.13 tiene una vulnerabilidad de gravedad moderada conocida, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+      "libraryId": "Microsoft.Extensions.Identity.Core",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"Microsoft.Extensions.Identity.Core\" 10.0.13 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr",
+      "libraryId": "Microsoft.Extensions.Identity.Core",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "El paquete \"Microsoft.Extensions.Validation\" 10.0.13 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-rqwp-67g9-2w53",
+      "libraryId": "Microsoft.Extensions.Validation",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }

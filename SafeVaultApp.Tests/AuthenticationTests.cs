@@ -95,6 +95,21 @@ public sealed class AuthenticationTests
     }
 
     [Fact]
+    public async Task AuthenticationCookieIsSecureOutsideDevelopment()
+    {
+        using var factory = new SafeVaultApiFactory()
+            .WithWebHostBuilder(builder => builder.UseEnvironment("Production"));
+        using var client = factory.CreateClient();
+
+        using var response = await client.PostAsJsonAsync("api/auth/register", ValidRegistration);
+
+        Assert.Equal(HttpStatusCode.Created, response.StatusCode);
+        Assert.Contains(
+            response.Headers.GetValues("Set-Cookie"),
+            cookie => cookie.Contains("; secure", StringComparison.OrdinalIgnoreCase));
+    }
+
+    [Fact]
     public async Task AdminCanListCreateAndChangeManagedUserRoles()
     {
         using var factory = new SafeVaultApiFactory("vaultadmin", "Practice!AdminPassword123");
