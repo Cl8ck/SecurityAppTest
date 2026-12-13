@@ -47,11 +47,17 @@ When prompted, enter the practice password provided for your local environment. 
 
 ## Deploy a public demo to Render
 
-The root `render.yaml` defines a free Render web service that builds the server and Blazor client from the included `Dockerfile`. Push the repository to GitHub, then create a Blueprint in Render and select that repository. Render will prompt for `SafeVault__AdminPassword`; enter a unique password that meets the Identity policy. The demo admin username is `DemoAdmin`.
+The root `render.yaml` defines a free Render web service that builds the server and Blazor client from the included `Dockerfile`. The Docker build publishes the client separately so its fingerprinted WebAssembly loader is served correctly. Push the repository to GitHub, then create a Blueprint in Render and select that repository. Render will prompt for `SafeVault__AdminPassword`; enter a unique password that meets the Identity policy. The demo admin username is `DemoAdmin`.
 
 The password is intentionally not stored in GitHub. If you give visitors the demo credentials, assume they are public and use this service only with fake data. The Admin role can list accounts, create accounts (including Admins), and change roles.
 
 This demo uses SQLite on Render's ephemeral filesystem and has no persistent disk. Accounts and changes made during testing are lost when Render restarts or redeploys the service. When the database is fresh, the bootstrap settings recreate the demo admin. They do not reset the password for an existing account.
+
+### GitHub Actions deployment
+
+The `.github/workflows/ci-cd.yml` workflow restores dependencies, runs the test suite, and builds the Docker image for pull requests and pushes to `main`. A push to `main` triggers a Render deploy only after those checks pass. The Blueprint disables Render's separate auto-deploy to prevent duplicate deployments.
+
+In the Render service settings, create a deploy hook. Add its full URL as the GitHub repository Actions secret `RENDER_DEPLOY_HOOK_URL` under **Settings → Secrets and variables → Actions**. Keep the hook URL private; anyone with it can trigger deployments. Pull requests never receive this secret or trigger production deploys.
 
 ## Authentication and management API
 

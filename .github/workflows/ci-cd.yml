@@ -1,0 +1,56 @@
+name: CI and Render deploy
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Test and build container
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore test dependencies
+        run: dotnet restore SafeVaultApp.Tests/SafeVaultApp.Tests.csproj
+
+      - name: Run tests
+        run: dotnet test SafeVaultApp.Tests/SafeVaultApp.Tests.csproj --configuration Release --no-restore
+
+      - name: Build Docker image
+        run: docker build --pull --tag safevault-demo:${{ github.sha }} .
+
+  deploy:
+    name: Deploy to Render
+    needs: validate
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Render deploy hook
+        env:
+          RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "${RENDER_DEPLOY_HOOK_URL:-}" ]; then
+            echo "Set the RENDER_DEPLOY_HOOK_URL repository secret before deploying." >&2
+            exit 1
+          fi
+
+          curl --fail --silent --show-error \
+            --output /dev/null \
+            --write-out 'Render accepted the deploy request (HTTP %{http_code}).\n' \
+            --request POST \
+            "$RENDER_DEPLOY_HOOK_URL"
